@@ -1,0 +1,2 @@
+# Quality-Constrained-Early-Stopping-for-Diffusion-Models-with-Train-Holdout-Similarity-Monitoring
+Kajian utama dari Literatur Bonnaire et al. (NeurIPS 2025), “Why Diffusion Models Don’t Memorize: The Role of Implicit Dynamical Regularization in Training.”** Kajian ini dipilih karena pertanyaannya terukur, metodenya dapat diuji dengan U-Net kecil pada citra 32×32, dan hasilnya langsung dapat ditindaklanjuti menjadi aturan *early stopping*.
