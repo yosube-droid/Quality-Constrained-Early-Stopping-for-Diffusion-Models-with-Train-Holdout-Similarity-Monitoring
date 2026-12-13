@@ -1,2 +1,27 @@
-# Quality-Constrained-Early-Stopping-for-Diffusion-Models-with-Train-Holdout-Similarity-Monitoring
-Kajian utama dari Literatur Bonnaire et al. (NeurIPS 2025), “Why Diffusion Models Don’t Memorize: The Role of Implicit Dynamical Regularization in Training.”** Kajian ini dipilih karena pertanyaannya terukur, metodenya dapat diuji dengan U-Net kecil pada citra 32×32, dan hasilnya langsung dapat ditindaklanjuti menjadi aturan *early stopping*.
+# Quality-Constrained Early Stopping for Diffusion Models with Train–Holdout Similarity Monitoring
+
+## Generalisasi dan Memorization
+
+## Implementasi eksekusi dari `Project_Tahap_1_Kajian_Utama.pdf`.
+
+## Instalasi
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+## Uji cepat sintetis
+
+```powershell
+.\.venv\Scripts\python.exe diffusion_project.py --dataset synthetic --seeds 1 --max-n 512 --output outputs/synthetic
+```
+
+## Dataset citra
+
+Tempatkan citra CelebA atau folder citra yang dapat dibaca `torchvision.ImageFolder` pada `data/celeba`, lalu jalankan:
+
+```powershell
+.\.venv\Scripts\python.exe diffusion_project.py --dataset celeba --data-dir data/celeba --seeds 3 --output outputs/celeba
+```
+
+Program menyimpan checkpoint, metrik validasi, status risiko, dan ringkasan ke direktori output. Citra CelebA dipakai untuk memastikan pipeline.

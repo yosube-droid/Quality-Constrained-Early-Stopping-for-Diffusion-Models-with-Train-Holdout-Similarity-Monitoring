@@ -1,0 +1,22 @@
+seed: 42
+device: auto
+dataset: synthetic
+data_dir: data/celeba
+image_size: 32
+batch_size: 32
+channels: 1
+train_sizes: [128, 512, 1024, 4096]
+num_val: 1024
+num_test: 2048
+width: 16
+optimizer: adam
+learning_rate: 0.0002
+weight_decay: 0.0
+timesteps: 200
+ddim_steps: 50
+num_samples: 512
+checkpoints: [100, 500, 1000, 2000, 5000, 10000]
+fid_threshold: 100.0
+fid_tolerance: 10.0
+memory_ratio_threshold: 0.333333
+memory_fraction_threshold: 0.05
