@@ -1,0 +1,32 @@
+seed: 42
+device: cpu
+dataset: synthetic
+data_dir: data/celeba
+image_size: 32
+batch_size: 8
+channels: 1
+train_sizes: [32, 64]
+num_val: 64
+num_test: 64
+validation_samples: 64
+width: 8
+optimizer: adam
+learning_rate: 0.0002
+weight_decay: 0.0
+timesteps: 32
+ddim_steps: 4
+num_samples_per_seed: 8
+sampling_seeds: [701, 702, 703]
+feature_size: 4
+reference_pool_size: 64
+validation_timesteps: [1, 8, 16, 31]
+validation_noise_seed: 900042
+checkpoints: [10, 20, 30]
+memory_ratio_threshold: 0.333333
+pilot_train_size: 32
+pilot_seed_offset: 10000
+pilot_baseline_checkpoints: 2
+pilot_quality_slack: 0.1
+pilot_delta_margin: 0.125
+patience: 2
+quality_gain_tolerance: 0.01
