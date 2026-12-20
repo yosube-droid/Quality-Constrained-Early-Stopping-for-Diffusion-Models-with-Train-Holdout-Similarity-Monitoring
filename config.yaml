@@ -1,0 +1,39 @@
+seed: 42
+device: auto
+dataset: celeba
+data_dir: Data/CelebA/batches/batch_000
+image_size: 32
+batch_size: 32
+channels: 1
+train_sizes: [128]
+num_val: 256
+num_test: 256
+validation_samples: 256
+quality_reference_size: 256
+width: 16
+optimizer: adam
+optimizers: [adam, sgd]
+stop_rules: [combined, none, quality, loss, no-holdout, no-patience]
+learning_rate: 0.0002
+weight_decay: 0.0
+timesteps: 200
+ddim_steps: 50
+num_samples_per_seed: 128
+sampling_seeds: [7101, 7102, 7103, 7104, 7105, 7106, 7107, 7108]
+feature_backend: inception
+feature_batch_size: 16
+feature_size: 8
+reference_pool_size: 256
+validation_timesteps: [1, 50, 100, 199]
+validation_noise_seed: 900042
+checkpoints: [100, 500, 1000, 2000, 5000, 10000]
+memory_ratio_threshold: 0.333333
+pilot_train_size: 128
+pilot_training_seeds: [10042, 10043, 10044]
+pilot_baseline_checkpoints: 2
+pilot_quality_slack: 0.1
+pilot_delta_margin: 0.05
+patience: 2
+quality_gain_tolerance: 0.01
+audit_samples_per_seed: 16
+audit_max_pairs: 12

@@ -1,0 +1,12 @@
+# Deep learning
+torch
+torchvision
+
+# Data and metrics
+numpy
+scikit-learn
+tqdm
+
+# Image and configuration
+Pillow
+PyYAML
